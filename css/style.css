@@ -1,0 +1,288 @@
+
+/* ========================================
+   IDENTIDADE VISUAL M3SOFT
+   ======================================== */
+
+:root {
+    --azul-principal: #4B78CF;
+    --azul-hover: #3D65B5;
+    --cinza-titulo: #808080;
+    --cinza-texto: #666666;
+    --fundo: #F0F0F0;
+    --branco: #FFFFFF;
+    --borda: #DDDDDD;
+}
+
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--cinza-texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ========================================
+   CABEÇALHO
+   ======================================== */
+
+.cabecalho {
+    background: var(--branco);
+    padding: 18px 6%;
+    border-bottom: 1px solid var(--borda);
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.marca img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.marca h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--cinza-titulo);
+}
+
+.marca span {
+    font-size: 13px;
+    color: var(--cinza-titulo);
+}
+
+/* ========================================
+   CONTEÚDO PRINCIPAL
+   ======================================== */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    flex: 1;
+}
+
+/* ========================================
+   BANNER PRINCIPAL
+   ======================================== */
+
+.banner {
+    background: var(--azul-principal);
+    color: var(--branco);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.banner span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.banner h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+.banner p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--branco);
+}
+
+/* ========================================
+   CAMPO DE PESQUISA
+   ======================================== */
+
+.pesquisa {
+    position: relative;
+    margin: 28px 0;
+}
+
+.pesquisa input {
+    width: 100%;
+    padding: 16px 16px 16px 46px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--cinza-texto);
+    outline: none;
+    transition: 0.2s;
+}
+
+.pesquisa input:focus {
+    border-color: var(--azul-principal);
+    box-shadow: 0 0 0 3px #4B78CF20;
+}
+
+.pesquisa input::placeholder {
+    color: var(--cinza-titulo);
+}
+
+.icone-pesquisa {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    color: var(--cinza-titulo);
+    stroke-width: 1.8;
+    pointer-events: none;
+}
+
+/* ========================================
+   TÍTULO DOS MÓDULOS
+   ======================================== */
+
+.titulo-secao {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--cinza-titulo);
+    margin-bottom: 20px;
+}
+
+/* ========================================
+   ORGANIZAÇÃO DOS MÓDULOS
+   ======================================== */
+
+.modulos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+/* ========================================
+   CARTÕES DOS MÓDULOS
+   ======================================== */
+
+.modulo {
+    background: var(--branco);
+    padding: 24px 20px;
+    min-height: 145px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s ease;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.modulo:hover {
+    transform: translateY(-3px);
+    border-color: var(--azul-principal);
+    background: #F8FAFF;
+    box-shadow: 0 4px 12px #0000000D;
+}
+
+/* ========================================
+   ÍCONES DOS MÓDULOS
+   ======================================== */
+
+.icone {
+    width: 32px;
+    height: 32px;
+    color: var(--azul-principal);
+    stroke-width: 1.8;
+    background: transparent;
+    transition: 0.2s;
+}
+
+.modulo:hover .icone {
+    color: var(--azul-hover);
+}
+
+/* ========================================
+   TÍTULOS DOS CARTÕES
+   ======================================== */
+
+.modulo h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--cinza-texto);
+    margin: 12px 0 8px;
+}
+
+/* ========================================
+   DESCRIÇÕES DOS CARTÕES
+   ======================================== */
+
+.modulo p {
+    font-size: 13px;
+    color: var(--cinza-titulo);
+    line-height: 1.5;
+}
+
+/* ========================================
+   RODAPÉ
+   ======================================== */
+
+footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--cinza-titulo);
+    font-size: 13px;
+}
+
+/* ========================================
+   RESPONSIVIDADE - TABLETS
+   ======================================== */
+
+@media (max-width: 800px) {
+
+    .modulos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+}
+
+/* ========================================
+   RESPONSIVIDADE - CELULARES
+   ======================================== */
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 20px 16px;
+    }
+
+    .modulos {
+        grid-template-columns: 1fr;
+    }
+
+    .banner {
+        padding: 24px;
+    }
+
+    .banner h2 {
+        font-size: 24px;
+    }
+
+    .cabecalho {
+        padding: 15px 20px;
+    }
+}
