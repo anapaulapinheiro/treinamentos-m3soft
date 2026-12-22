@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Módulos | M3Soft</title>
+
+    <link rel="icon" href="imagens/m3_azul.ico">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://unpkg.com/lucide@0.456.0/dist/umd/lucide.min.js"></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="cabecalho">
+        <a href="index.html" class="marca">
+
+            <img src="imagens/m3_branco.ico" alt="M3Soft">
+
+            <div>
+                <h1>M3Soft</h1>
+                <span>Treinamentos internos</span>
+            </div>
+
+        </a>
+    </header>
+
+    <main class="container">
+
+        <!-- BOTÃO VOLTAR -->
+
+        <a href="index.html" class="botao-voltar" id="botao-voltar">
+            <i data-lucide="arrow-left"></i>
+            Voltar
+        </a>
+
+        <!-- CAMINHO DE NAVEGAÇÃO -->
+
+        <nav class="navegacao" id="navegacao"
+             aria-label="Caminho de navegação">
+        </nav>
+
+        <!-- BANNER -->
+
+        <section class="banner">
+
+            <span>CENTRAL DE TREINAMENTOS</span>
+
+            <h2 id="titulo-modulo">Treinamentos</h2>
+
+            <p id="descricao-modulo">
+                Consulte os treinamentos disponíveis.
+            </p>
+
+        </section>
+
+        <!-- PESQUISA -->
+
+        <section class="pesquisa">
+
+            <i data-lucide="search" class="icone-pesquisa"></i>
+
+            <input
+                id="campo-pesquisa"
+                type="search"
+                placeholder="Buscar treinamentos..."
+                aria-label="Buscar treinamentos"
+            >
+
+        </section>
+
+        <!-- SUBMÓDULOS -->
+
+        <section id="secao-submodulos" hidden>
+
+            <h2 class="titulo-secao">
+                Submódulos
+            </h2>
+
+            <div class="submodulos" id="lista-submodulos">
+            </div>
+
+        </section>
+
+        <!-- CONTEÚDOS -->
+
+        <section id="secao-conteudos" hidden>
+
+            <h2 class="titulo-secao">
+                Conteúdos disponíveis
+            </h2>
+
+            <!-- FILTROS -->
+
+            <div class="filtros">
+
+                <button type="button"
+                        class="filtro ativo"
+                        data-tipo="todos"
+                        aria-pressed="true">
+                    <i data-lucide="layers"></i>
+                    Todos
+                </button>
+
+                <button type="button"
+                        class="filtro"
+                        data-tipo="video"
+                        aria-pressed="false">
+                    <i data-lucide="play-circle"></i>
+                    Vídeos
+                </button>
+
+                <button type="button"
+                        class="filtro"
+                        data-tipo="pdf"
+                        aria-pressed="false">
+                    <i data-lucide="file-text"></i>
+                    PDFs
+                </button>
+
+                <button type="button"
+                        class="filtro"
+                        data-tipo="artigo"
+                        aria-pressed="false">
+                    <i data-lucide="book-open"></i>
+                    Artigos
+                </button>
+
+            </div>
+
+            <!-- LISTAGEM -->
+
+            <div class="lista-conteudos" id="lista-conteudos">
+            </div>
+
+        </section>
+
+        <!-- MENSAGEM SEM RESULTADOS -->
+
+        <section class="mensagem-vazia"
+                 id="mensagem-vazia"
+                 aria-live="polite"
+                 hidden>
+
+            <i data-lucide="folder-open"></i>
+
+            <h3 id="titulo-mensagem">
+                Nenhum conteúdo encontrado
+            </h3>
+
+            <p id="descricao-mensagem">
+                Novos treinamentos serão disponibilizados em breve.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+        M3Soft Sistemas | Plataforma de uso interno
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

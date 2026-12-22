@@ -23,7 +23,7 @@
             <img src="imagens/m3_branco.ico" alt="M3Soft">
 
             <div>
-                <h1>M3Soft</h1>
+                <h1>m3soft</h1>
                 <span>Treinamentos internos</span>
             </div>
         </div>
@@ -52,6 +52,7 @@
             <i data-lucide="search" class="icone-pesquisa"></i>
 
             <input
+                id="campo-pesquisa"
                 type="search"
                 placeholder="Buscar treinamentos..."
                 aria-label="Buscar treinamentos"
@@ -62,101 +63,117 @@
 
         <h2 class="titulo-secao">Módulos de treinamento</h2>
 
-        <section class="modulos">
+        <section class="modulos" id="lista-modulos">
 
             <!-- 01 - FISCAL -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="fiscal">
                 <i data-lucide="file-text" class="icone"></i>
                 <h3>Fiscal</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 02 - REFORMA TRIBUTÁRIA -->
+            <!-- 02 - CT-e E MDF-e -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="transporte">
+                <i data-lucide="truck" class="icone"></i>
+                <h3>CT-e e MDF-e</h3>
+                <p>Ver treinamentos</p>
+            </article>
+
+            <!-- 03 - REFORMA TRIBUTÁRIA -->
+
+            <article class="modulo" data-modulo="reforma-tributaria">
                 <i data-lucide="landmark" class="icone"></i>
                 <h3>Reforma Tributária</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 03 - FINANCEIRO -->
+            <!-- 04 - FINANCEIRO -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="financeiro">
                 <i data-lucide="wallet" class="icone"></i>
                 <h3>Financeiro</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 04 - ESTOQUE -->
+            <!-- 05 - ESTOQUE -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="estoque">
                 <i data-lucide="box" class="icone"></i>
                 <h3>Estoque</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 05 - VENDAS E PDV -->
+            <!-- 06 - VENDAS E PDV -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="vendas-pdv">
                 <i data-lucide="shopping-cart" class="icone"></i>
                 <h3>Vendas e PDV</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 06 - CADASTROS -->
+            <!-- 07 - CADASTROS -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="cadastros">
                 <i data-lucide="users" class="icone"></i>
                 <h3>Cadastros</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 07 - RELATÓRIOS -->
+            <!-- 08 - RELATÓRIOS -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="relatorios">
                 <i data-lucide="chart-bar" class="icone"></i>
                 <h3>Relatórios</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 08 - DEMANDER -->
+            <!-- 09 - DEMANDER -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="demander">
                 <i data-lucide="smartphone" class="icone"></i>
                 <h3>Demander</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 09 - CONFIGURAÇÕES -->
+            <!-- 10 - CONFIGURAÇÕES -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="configuracoes">
                 <i data-lucide="settings" class="icone"></i>
                 <h3>Configurações</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 10 - PARAMETRIZAÇÃO DO SISTEMA -->
+            <!-- 11 - PARAMETRIZAÇÃO DO SISTEMA -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="parametrizacao">
                 <i data-lucide="sliders-horizontal" class="icone"></i>
                 <h3>Parametrização do Sistema</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 11 - SQL E BANCO DE DADOS -->
+            <!-- 12 - SQL E BANCO DE DADOS -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="sql">
                 <i data-lucide="database" class="icone"></i>
                 <h3>SQL e Banco de Dados</h3>
                 <p>Ver treinamentos</p>
             </article>
 
-            <!-- 12 - SUPORTE TÉCNICO -->
+            <!-- 13 - SUPORTE TÉCNICO -->
 
-            <article class="modulo">
+            <article class="modulo" data-modulo="suporte">
                 <i data-lucide="monitor" class="icone"></i>
                 <h3>Suporte técnico</h3>
+                <p>Ver treinamentos</p>
+            </article>
+
+            <!-- 14 - MÓDULOS COMPLEMENTARES -->
+
+            <article class="modulo" data-modulo="complementares">
+                <i data-lucide="layers" class="icone"></i>
+                <h3>Módulos Complementares</h3>
                 <p>Ver treinamentos</p>
             </article>
 
